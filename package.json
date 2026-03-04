@@ -1,0 +1,12 @@
+{
+  "name": "fortune-cookie",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Aleksandr Bugaevskii",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
